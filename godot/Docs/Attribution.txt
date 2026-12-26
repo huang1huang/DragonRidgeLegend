@@ -1,0 +1,59 @@
+龙脊传说 · 龙之契约     Dragon Ridge Legend    0.12.0
+
+原项目 https://github.com/huang1huang/DragonRidgeLegend
+快照 79907236f44f0f2c309e9e80a44cf35a7af241a3
+原项目 package.json 标注作者为 DragonRidge Studio，授权为 MIT。
+本地重构沿用该项目的中文剧情、城镇与区域、敌人和成长数据，以及同伴入队、居民交谈、每周事件的原文与规则。
+本次移植补写了居民回忆的第二句、雷纳德的问候与部分路线衔接对白。归途篇沿用原版六种终局文本，并加入誓愿与归隐的可玩入口。Godot 版的运行时、界面、背景与人物图集单独制作。
+织梦篇沿用原版已有的英文词条，补译内置剧情和界面。「渡灯人」和「风的试炼」为本次移植编写的双语模组示例。
+潮汐篇的《潮钟之誓》为自定义主线、Lua 和首领机制编写，使用游戏已有的角色和环境图集。
+烬誓篇新增原创双语模组《余烬铸坊》和原生示例 ForgePlugin。
+星砧篇新增 Node-API 示例 AnvilPlugin 及独立的 Electron 扩展宿主。
+可选 Windows x64 完整包使用原工程锁定的 Electron 28.3.3，原始许可见 Electron/LICENSE 和 Electron/LICENSES.chromium.html。
+https://github.com/electron/electron/releases/tag/v28.3.3
+Node-API 头文件与链接库取自同一版本的官方 Electron SDK，仅在编译时使用。
+https://artifacts.electronjs.org/headers/dist/v28.3.3/SHASUMS256.txt
+JavaScript 使用 Jint 4.18.2（BSD-2-Clause）与 Acornima 1.9.1（BSD-3-Clause）。
+https://github.com/sebastienros/jint 和 https://github.com/adams85/acornima
+许可见 Jint.txt 和 Acornima.txt。
+脚本由 KeraLua 1.4.11 调用 Lua 5.4.9 运行。许可证随包提供，见 KeraLua.txt 和 Lua.txt。
+https://github.com/NLua/KeraLua
+https://www.lua.org/ftp/lua-5.4.9.tar.gz
+
+强力战技演出取自原项目 DragonRidgeLegend_Data/StreamingAssets/assets/skillvfx/，由 Tools/Clips.ps1 仅转换画面。
+三个片段分别对应 skill_dragon_awakening、skill_last_stand、skill_legend_strike。
+
+实时合成器由 C# 实现。Tools/Synth.cjs 从同一快照的 src/engine/audio_system.js、audio_bgm.js、
+audio_ambience.js、audio_sfx_bank.js 转换已有声音参数与调度数据，保存为 Data/Synth.json。
+ShortSounds 中的四段可选短音效沿用早期 Godot 试玩版的 Sound 生成素材。
+
+Original Dragon Ridge Legend game data, narrative, audio programs and skill cinematics
+Copyright (c) DragonRidge Studio
+
+MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Godot Engine 4.8 .NET and bundled components — see Godot.txt
+.NET runtime — see DotNet-License.txt and DotNet-Notices.txt
+RidgeSerif and RidgeSans — weight instances and subsets of Noto Serif SC
+and Noto Sans SC under the SIL Open Font License. See OFL-Serif.txt and OFL-Sans.txt.
+New illustrations were made with OpenAI image generation. Four optional WAV files
+in ShortSounds were generated with the Sound plugin. The three Theora clips use the visual streams
+of the original skill cinematics. No audio from those clips is included.
